@@ -7,7 +7,7 @@ A simple task management app to organize daily activities.
 - Mark as completed  
 - Dynamic updates  
 
-## Tech
+## TechStack
 HTML, CSS, JavaScript  
 
 ## Live Demo
